@@ -1446,6 +1446,36 @@
                     virus: [],
                     sinatributo: []
                 },
+                gekkomon: {
+                    nombre: "GEKKOMON",
+                    etapa: "Rookie",
+                    atributo: "Datos",
+                    imagen: "https://imgur.com/o6enrXt.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                pristimon: {
+                    nombre: "PRISTIMON",
+                    etapa: "Rookie",
+                    atributo: "Vacuna",
+                    imagen: "https://imgur.com/8Bt7jr1.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                chiropmon: {
+                    nombre: "CHIROPMON",
+                    etapa: "Rookie",
+                    atributo: "Virus",
+                    imagen: "https://imgur.com/ldqec4e.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
             };
             const TYPE_INFO = {
                 datos: {
