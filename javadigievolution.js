@@ -767,7 +767,7 @@
                     sinatributo: []
                 },
                 kyaromon: {
-                    nombre: "KYOROMON",
+                    nombre: "KYAROMON",
                     etapa: "Baby",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/xx0Xwqm.png",
