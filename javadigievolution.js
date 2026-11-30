@@ -1553,6 +1553,10 @@
                 rookie: {
                     nombre: "ROOKIE",
                     etapa: "Rookie"
+                },
+                rookie: {
+                    nombre: "CHAMPION",
+                    etapa: "Champion"
                 }
             };
             /* =========================================================
