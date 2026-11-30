@@ -44,7 +44,7 @@
                     datos: [],
                     vacuna: [],
                     virus: [],
-                    sinatributo: ["botamon", "yuramon", "yukimibotamon", "poyomon", "zuromon", "bubbmon", "pyonmon", "choromon", "tsubumon", "mokumon", "punimon", "popomon", "pitchmon", "nyokimon", "cocomon", "puwamon", "petitmon", "curimon", "jyarimon", "pururumon", "keemon", "yolkmon", "puyomon", "leafmon", "dokimon", "paomon", "relemon", "ketomon", "sunamon", "zerimon", "chicomon", "pusumon"]
+                    sinatributo: ["botamon", "yuramon", "yukimibotamon", "poyomon", "zuromon", "bubbmon", "pyonmon", "choromon", "tsubumon", "mokumon", "punimon", "popomon", "pitchmon", "nyokimon", "cocomon", "puwamon", "petitmon", "curimon", "jyarimon", "pururumon", "keemon", "yolkmon", "puyomon", "leafmon", "dokimon", "paomon", "relemon", "ketomon", "sunamon", "zerimon", "chicomon", "pusumon", "kekomon", "pafumon"]
                 },
                 botamon: {
                     nombre: "BOTAMON",
