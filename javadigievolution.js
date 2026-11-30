@@ -423,7 +423,7 @@
                     imagen: "https://imgur.com/hiGeyhx.png",
                     datos: ["lopmon"],
                     vacuna: [],
-                    virus: ["blackagumon", "gazimon", "goburimon", "gizamon", "impmon", "picodevimon", "tukaimon"],
+                    virus: ["blackagumon", "gazimon", "goburimon", "gizamon", "impmon", "picodevimon", "tukaimon","chiropmon"],
                     sinatributo: []
                 },
                 tanemon: {
@@ -763,6 +763,26 @@
                     imagen: "https://imgur.com/J1YeSmA.png",
                     datos: [],
                     vacuna: ["vmon"],
+                    virus: [],
+                    sinatributo: []
+                },
+                kyaromon: {
+                    nombre: "KYOROMON",
+                    etapa: "Baby",
+                    atributo: "Sin definir",
+                    imagen: "https://imgur.com/xx0Xwqm.png",
+                    datos: [],
+                    vacuna: ["pristimon"],
+                    virus: [],
+                    sinatributo: []
+                },
+                kekkomon: {
+                    nombre: "KEKKOMON",
+                    etapa: "Baby",
+                    atributo: "Sin definir",
+                    imagen: "https://imgur.com/LKsxXJ0.png",
+                    datos: [],
+                    vacuna: ["pristimon"],
                     virus: [],
                     sinatributo: []
                 },
