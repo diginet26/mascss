@@ -771,9 +771,9 @@
                     etapa: "Baby",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/xx0Xwqm.png",
-                    datos: [],
+                    datos: ["elecmon"],
                     vacuna: ["pristimon"],
-                    virus: [],
+                    virus: ["goburimon"],
                     sinatributo: []
                 },
                 kekkomon: {
@@ -782,7 +782,7 @@
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/LKsxXJ0.png",
                     datos: [],
-                    vacuna: ["pristimon"],
+                    vacuna: ["gekkomon"],
                     virus: [],
                     sinatributo: []
                 },
