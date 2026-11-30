@@ -366,6 +366,26 @@
                     virus: [],
                     sinatributo: ["pusurimon"]
                 },
+                kekomon: {
+                    nombre: "KEKOMON",
+                    etapa: "Fresh",
+                    atributo: "Sin atributo",
+                    imagen: "https://imgur.com/ExABODA.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: ["kekkomon"]
+                },
+                pafumon: {
+                    nombre: "PAFUMON",
+                    etapa: "Fresh",
+                    atributo: "Sin atributo",
+                    imagen: "https://imgur.com/j2a1nvc.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: ["kyaromon"]
+                },
                 koromon: {
                     nombre: "KOROMON",
                     etapa: "Baby",
