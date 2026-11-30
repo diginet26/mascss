@@ -801,7 +801,7 @@
                     etapa: "Rookie",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/fQKpKdf.png",
-                    datos: [],
+                    datos: ["monochromon"],
                     vacuna: [],
                     virus: [],
                     sinatributo: []
@@ -811,7 +811,7 @@
                     etapa: "Rookie",
                     atributo: "Datos",
                     imagen: "https://imgur.com/kpYtmri.png",
-                    datos: [],
+                    datos: ["monochromon"],
                     vacuna: [],
                     virus: [],
                     sinatributo: []
@@ -853,7 +853,7 @@
                     imagen: "https://imgur.com/qv4c5YH.png",
                     datos: [],
                     vacuna: [],
-                    virus: [],
+                    virus: ["darklizamon"],
                     sinatributo: []
                 },
                 betamon: {
@@ -1231,7 +1231,7 @@
                     etapa: "Rookie",
                     atributo: "Vacuna",
                     imagen: "https://imgur.com/dgatNSU.png",
-                    datos: [],
+                    datos: ["monochromon"],
                     vacuna: [],
                     virus: [],
                     sinatributo: []
@@ -1511,6 +1511,26 @@
                     etapa: "Rookie",
                     atributo: "Virus",
                     imagen: "https://imgur.com/ldqec4e.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                monochromon: {
+                    nombre: "MONOCHROMON",
+                    etapa: "Champion",
+                    atributo: "Datos",
+                    imagen: "https://imgur.com/0WEwbLi.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                darklizamon: {
+                    nombre: "DARKLIZAMON",
+                    etapa: "Champion",
+                    atributo: "Virus",
+                    imagen: "https://imgur.com/wF3e2AD.png",
                     datos: [],
                     vacuna: [],
                     virus: [],
