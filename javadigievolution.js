@@ -1574,7 +1574,7 @@
                     nombre: "ROOKIE",
                     etapa: "Rookie"
                 },
-                rookie: {
+                champion: {
                     nombre: "CHAMPION",
                     etapa: "Champion"
                 }
