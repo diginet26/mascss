@@ -20680,11 +20680,37 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
 
 
 /* =========================================================
-   DIGITAL RIFT — INTERLINEADO DEL INVENTARIO
+   DIGITAL RIFT — INTERLINEADO Y DESPLAZAMIENTO DEL INVENTARIO
    ========================================================= */
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body {
+    height: 20rem;
+    min-height: 20rem;
+    max-height: 20rem;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--emblema2) var(--theme-panel-deep);
+}
+
 #dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body,
 #dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body dl,
 #dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body dd,
 #dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body .field_uneditable {
     line-height: 1.65 !important;
 }
+
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body::-webkit-scrollbar {
+    width: 7px;
+}
+
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body::-webkit-scrollbar-track {
+    background: var(--theme-panel-deep);
+}
+
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: var(--emblema2);
+}
+
