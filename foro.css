@@ -20677,3 +20677,14 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
     color: #b8c5ce;
     font-size: 12px;
 }
+
+
+/* =========================================================
+   DIGITAL RIFT — INTERLINEADO DEL INVENTARIO
+   ========================================================= */
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body,
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body dl,
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body dd,
+#dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body .field_uneditable {
+    line-height: 1.65 !important;
+}
