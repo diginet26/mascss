@@ -20683,10 +20683,10 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
    DIGITAL RIFT — INTERLINEADO Y DESPLAZAMIENTO DEL INVENTARIO
    ========================================================= */
 #dg-profile .dg-profile-links + .dg-profile-content-section .dg-profile-content-body {
-    height: 20rem;
-    min-height: 20rem;
-    max-height: 20rem;
-    box-sizing: border-box;
+    height: 100px;
+    min-height: 100px;
+    max-height: 100px;
+    box-sizing: content-box;
     overflow-y: auto;
     overflow-x: hidden;
     overscroll-behavior: contain;
