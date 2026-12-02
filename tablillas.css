@@ -5230,6 +5230,7 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
 
 .dr-battle .battle-bar.hp {
     margin-top: -2.625rem;
+    margin-bottom: 4.75rem;
     position: relative;
     z-index: 3;
 }
@@ -5237,6 +5238,7 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
 @media screen and (max-width: 45rem) {
     .dr-battle .battle-bar.hp {
         margin-top: 1.125rem;
+        margin-bottom: 1.25rem;
     }
 }
 
@@ -5246,6 +5248,6 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
 
 .dr-battle .battle-bar.hp,
 .dr-battle .battle-bar.hp b {
-    border-radius: 0.25rem;
+    border-radius: 999px;
 }
 
