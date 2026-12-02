@@ -85,7 +85,21 @@
         });
     }
 
+
+    /* DIGITAL RIFT — CARGA DE BURBUJAS DE PARTICIPANTES */
+    function loadTopicParticipantBubbles() {
+        if (document.querySelector('script[data-dr-topic-participants]')) return;
+
+        var script = document.createElement('script');
+        script.src = 'https://diginet26.github.io/mascss/participantes.js?v=1';
+        script.async = true;
+        script.setAttribute('data-dr-topic-participants', 'true');
+
+        (document.head || document.documentElement).appendChild(script);
+    }
+
     function init() {
+        loadTopicParticipantBubbles();
         syncInfoRowLayout();
         recentRoot = document.getElementById("rift-recent-content");
         if (!recentRoot) return;
