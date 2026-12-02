@@ -115,7 +115,7 @@
         if (!list || list.dataset.drParticipantsExpanded) return;
 
         var morePoster = list.querySelector('.poster-more');
-        var moreList = morePoster && morePoster.querySelector('.poster-more-list');
+        var moreList = morePoster && (morePoster.querySelector('.poster-more-list') || morePoster);
 
         if (!morePoster || !moreList) return;
 
