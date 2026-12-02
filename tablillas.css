@@ -5222,3 +5222,21 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
     }
 }
 
+/* ==========================================================
+   DIGITAL RIFT — COMBATE: BARRA HP SOBRE EL SEPARADOR
+   La barra se eleva hasta la zona inferior de la cabecera.
+   En móvil conserva su posición natural.
+   ========================================================== */
+
+.dr-battle .battle-bar.hp {
+    margin-top: -1.875rem;
+    position: relative;
+    z-index: 3;
+}
+
+@media screen and (max-width: 45rem) {
+    .dr-battle .battle-bar.hp {
+        margin-top: 1.125rem;
+    }
+}
+
