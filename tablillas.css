@@ -5229,8 +5229,8 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
    ========================================================== */
 
 .dr-battle .battle-bar.hp {
-    margin-top: -2.625rem;
-    margin-bottom: 4.75rem;
+    margin-top: -1.875rem;
+    margin-bottom: 1.5rem;
     position: relative;
     z-index: 3;
 }
