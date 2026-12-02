@@ -20718,7 +20718,12 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
 
 /* =========================================================
    DIGITAL RIFT — PARTICIPANTES: AVATARES SIN +N
+   Cada participante ocupa su propio espacio horizontal.
    ========================================================= */
+.dr-topic-tools-right {
+    max-width: 100%;
+}
+
 .dr-topic-tools-right .poster-list.posts-users-list {
     display: flex !important;
     align-items: center;
@@ -20727,10 +20732,10 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
     width: max-content !important;
     max-width: 100%;
     overflow: visible !important;
-    gap: 0 !important;
+    gap: .35rem !important;
 }
 
-/* Unifica el tamaño de las burbujas nativas y las nuevas. */
+/* Avatares nativos y burbujas recuperadas desde los perfiles. */
 .dr-topic-tools-right .poster-list.posts-users-list > .poster:not(.poster-more),
 .dr-topic-tools-right .poster-list.posts-users-list > .dr-topic-participant {
     position: relative !important;
@@ -20739,18 +20744,13 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
     width: 2.15rem !important;
     min-width: 2.15rem !important;
     height: 2.15rem !important;
-    margin: 0 0 0 -.48rem !important;
+    margin: 0 !important;
     padding: 0 !important;
     box-sizing: border-box !important;
     transform: none !important;
 }
 
-/* Conserva el solapamiento suave de los avatares originales. */
-.dr-topic-tools-right .poster-list.posts-users-list > .poster:not(.poster-more):first-child,
-.dr-topic-tools-right .poster-list.posts-users-list > .dr-topic-participant:first-of-type {
-    margin-left: 0 !important;
-}
-
+/* Borde circular y tamaño uniforme para los avatares nativos. */
 .dr-topic-tools-right .poster-list.posts-users-list > .poster:not(.poster-more)::before {
     width: 2.15rem !important;
     height: 2.15rem !important;
@@ -20771,7 +20771,7 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
 
 /* Burbujas creadas a partir de los perfiles del desplegable +N. */
 .dr-topic-tools-right .poster-list.posts-users-list > .dr-topic-participant {
-    z-index: 10;
+    z-index: 1;
 }
 
 .dr-topic-tools-right .poster-list.posts-users-list > .dr-topic-participant > a {
@@ -20813,17 +20813,17 @@ body.light-mode #main-content > .panel:has(> .inner > h1.page-title + p > a) > .
     letter-spacing: .03rem;
 }
 
-/* El total de participantes permanece visible al final de las burbujas. */
+/* El contador total permanece después de todas las burbujas. */
 .dr-topic-tools-right .poster-list.posts-users-list > .poster-count {
     position: relative !important;
     flex: 0 0 auto !important;
-    margin: 0 0 0 .6rem !important;
+    margin: 0 0 0 .3rem !important;
     padding: 0 !important;
     white-space: nowrap;
     line-height: 1.2 !important;
 }
 
-/* En pantallas estrechas, la fila puede desplazarse sin romper la cabecera. */
+/* En móvil, la fila puede desplazarse horizontalmente. */
 @media (max-width: 700px) {
     .dr-topic-tools-right {
         width: 100%;
