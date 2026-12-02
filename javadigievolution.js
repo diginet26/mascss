@@ -1362,7 +1362,7 @@
                     atributo: "Vacuna",
                     imagen: "https://imgur.com/YNfRzn4.png",
                     datos: [],
-                    vacuna: [],
+                    vacuna: ["galgomon"],
                     virus: [],
                     sinatributo: []
                 },
@@ -1412,7 +1412,7 @@
                     atributo: "Vacuna",
                     imagen: "https://imgur.com/hU1nwnW.png",
                     datos: [],
-                    vacuna: [],
+                    vacuna: ["galgomon"],
                     virus: [],
                     sinatributo: []
                 },
@@ -1531,6 +1531,16 @@
                     etapa: "Champion",
                     atributo: "Virus",
                     imagen: "https://imgur.com/wF3e2AD.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                galgomon: {
+                    nombre: "GALGOMON",
+                    etapa: "Champion",
+                    atributo: "Vacuna",
+                    imagen: "https://imgur.com/xg3apXz.png",
                     datos: [],
                     vacuna: [],
                     virus: [],
