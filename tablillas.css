@@ -5240,3 +5240,12 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
     }
 }
 
+/* ==========================================================
+   DIGITAL RIFT — COMBATE: BORDES REDONDEADOS EN HP
+   ========================================================== */
+
+.dr-battle .battle-bar.hp,
+.dr-battle .battle-bar.hp b {
+    border-radius: 0.25rem;
+}
+
