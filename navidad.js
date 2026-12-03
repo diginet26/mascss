@@ -11,6 +11,10 @@
     var STORAGE_KEY = 'digitalRiftChristmasSkin';
     var BODY_CLASS = 'dr-christmas-mode';
     var BUTTON_ID = 'dr-christmas-toggle';
+    var CHRISTMAS_CHARACTER_URL = 'https://imgur.com/stIUuq3.png';
+    var characterObserver = null;
+    var characterNode = null;
+    var characterFinder = null;
 
     function loadStylesheet() {
         if (document.getElementById('dr-christmas-stylesheet')) return;
@@ -63,6 +67,63 @@
         document.body.appendChild(right);
     }
 
+
+    function syncChristmasCharacter() {
+        var image = document.getElementById('rift-character-image');
+        if (!image) return;
+
+        if (image !== characterNode) {
+            if (characterObserver) characterObserver.disconnect();
+            characterNode = image;
+
+            characterObserver = new MutationObserver(function () {
+                syncChristmasCharacter();
+            });
+
+            characterObserver.observe(image, {
+                attributes: true,
+                attributeFilter: ['src']
+            });
+        }
+
+        var christmasActive = document.body.classList.contains(BODY_CLASS);
+        var currentSrc = image.getAttribute('src') || '';
+
+        if (christmasActive) {
+            if (currentSrc && currentSrc !== CHRISTMAS_CHARACTER_URL) {
+                image.dataset.drChristmasOriginalSrc = currentSrc;
+                image.setAttribute('src', CHRISTMAS_CHARACTER_URL);
+            }
+        } else {
+            var originalSrc = image.dataset.drChristmasOriginalSrc;
+            if (originalSrc && currentSrc === CHRISTMAS_CHARACTER_URL) {
+                image.setAttribute('src', originalSrc);
+            }
+            if (originalSrc) {
+                delete image.dataset.drChristmasOriginalSrc;
+            }
+        }
+    }
+
+    function watchForCharacterImage() {
+        syncChristmasCharacter();
+
+        if (document.getElementById('rift-character-image') || characterFinder) return;
+
+        characterFinder = new MutationObserver(function () {
+            if (document.getElementById('rift-character-image')) {
+                syncChristmasCharacter();
+                characterFinder.disconnect();
+                characterFinder = null;
+            }
+        });
+
+        characterFinder.observe(document.body, {
+            childList: true,
+            subtree: true
+        });
+    }
+
     function updateButton(enabled) {
         var button = document.getElementById(BUTTON_ID);
         if (!button) return;
@@ -76,6 +137,7 @@
         document.body.classList.toggle(BODY_CLASS, enabled);
         if (enabled) addSnow();
         else removeSnow();
+        syncChristmasCharacter();
         if (persist) savePreference(enabled);
         updateButton(enabled);
     }
@@ -106,6 +168,7 @@
     function start() {
         loadStylesheet();
         applySkin(readPreference(), false);
+        watchForCharacterImage();
         if (createButton()) return;
 
         // La navbar puede insertarse después de que cargue este script.
