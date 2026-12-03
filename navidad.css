@@ -200,9 +200,9 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
     height: 100vh !important;
     margin: 0 !important;
     padding: 0 !important;
-    object-fit: cover !important;
+    object-fit: fill !important;
     object-position: center center !important;
-    opacity: .82 !important;
+    opacity: .88 !important;
     pointer-events: none !important;
     user-select: none !important;
 }
