@@ -1,0 +1,228 @@
+/* =========================================================
+   DIGITAL RIFT — SKIN NAVIDEÑA
+   Activación controlada por navidad.js
+   No modifica foro.css ni media.css.
+   ========================================================= */
+
+/* PALETA BASE — MODO OSCURO */
+body.dr-christmas-mode {
+    --emblema1: #D8B66D;
+    --emblema2: #9D303B;
+    --linkc1: #4F8761;
+    --linkc2: #E5C982;
+    --linkc3: #183F30;
+    --accent1: var(--emblema1);
+    --accent2: var(--emblema2);
+    --accent3: var(--linkc3);
+    --theme-accent1: var(--emblema1);
+    --theme-accent2: var(--emblema2);
+    --theme-accent3: var(--linkc3);
+    --theme-linkc1: var(--linkc1);
+    --colorfondo: #101B16;
+    --colorfondo2: #172820;
+    --colorfondo3: #20372B;
+    --colorfondo4: #263D31;
+    --colortextodl: #E8EEE7;
+    --colortextod1: #F2F4EC;
+    --theme-panel: #17261F;
+    --theme-panel-alt: #20352A;
+    --theme-panel-deep: #0D1712;
+    --theme-border: #496552;
+    --theme-text: #E8EEE7;
+    --theme-text-muted: #B5C4B7;
+    --body-background: #101B16;
+    --post-background: #17261F;
+    background-color: #101B16 !important;
+    color: #E8EEE7;
+}
+
+/* PALETA ADAPTADA — MODO CLARO */
+body.light-mode.dr-christmas-mode {
+    --colorfondo: #F3EFE4;
+    --colorfondo2: #E9E3D5;
+    --colorfondo3: #E1E9DD;
+    --colorfondo4: #D4E0D3;
+    --colortextodl: #34463A;
+    --colortextod1: #2B3D32;
+    --theme-panel: #F5F1E7;
+    --theme-panel-alt: #EAE5D9;
+    --theme-panel-deep: #FFFDF7;
+    --theme-border: #C6B88F;
+    --theme-text: #34463A;
+    --theme-text-muted: #68796C;
+    --body-background: #F3EFE4;
+    --post-background: #F5F1E7;
+    background-color: #F3EFE4 !important;
+    color: #34463A;
+}
+
+/* CABECERA Y NAVEGACIÓN */
+body.dr-christmas-mode #digimon-navbar {
+    background: linear-gradient(105deg, #0E1B15 0%, #173528 48%, #10221A 100%) !important;
+    border-color: var(--emblema1) !important;
+    box-shadow: 0 0 0 1px rgba(0,0,0,.35), 0 0 22px rgba(216,182,109,.13), inset 0 0 22px rgba(0,0,0,.32) !important;
+}
+body.dr-christmas-mode #digimon-navbar::before {
+    opacity: .14;
+    background-image:
+        linear-gradient(90deg, transparent 48%, rgba(216,182,109,.65) 49%, transparent 50%),
+        linear-gradient(180deg, transparent 48%, rgba(79,135,97,.7) 49%, transparent 50%) !important;
+}
+body.dr-christmas-mode .digimon-navbar-sub {
+    border-top-color: var(--emblema1) !important;
+    background: linear-gradient(90deg, #173D2E, #24543A 48%, #173D2E) !important;
+}
+body.dr-christmas-mode .digimon-avatar-frame {
+    background: #9D303B !important;
+    border-color: var(--emblema1) !important;
+    box-shadow: 0 0 9px rgba(216,182,109,.42), inset 0 0 8px rgba(0,0,0,.6) !important;
+}
+body.dr-christmas-mode .digimon-digital-line {
+    background: linear-gradient(90deg, transparent, var(--emblema1), var(--linkc1), var(--emblema1), transparent) !important;
+    box-shadow: 0 0 6px rgba(216,182,109,.3) !important;
+}
+body.dr-christmas-mode .digimon-main-button {
+    border-color: var(--emblema1) !important;
+    background: linear-gradient(145deg, #19382A, #10241B) !important;
+    color: #F5F0E4 !important;
+}
+body.dr-christmas-mode .digimon-main-button:hover {
+    background: #9D303B !important;
+    border-color: #E5C982 !important;
+    color: #FFF7E6 !important;
+    box-shadow: 0 0 10px rgba(216,182,109,.32) !important;
+}
+body.dr-christmas-mode .digimon-icon-button,
+body.dr-christmas-mode .digimon-sub-button {
+    border-color: var(--emblema1) !important;
+    color: #FFF8E9 !important;
+}
+body.dr-christmas-mode .digimon-icon-button:hover,
+body.dr-christmas-mode .digimon-sub-button:hover {
+    background: #9D303B !important;
+    border-color: #E5C982 !important;
+    color: #FFF8E9 !important;
+    box-shadow: 0 0 9px rgba(216,182,109,.35) !important;
+}
+body.dr-christmas-mode #digimon-search-input {
+    background: #10251B !important;
+    border-color: var(--emblema1) !important;
+    color: #F5F0E4 !important;
+}
+body.dr-christmas-mode #digimon-search-input:focus {
+    border-color: #E5C982 !important;
+    box-shadow: 0 0 9px rgba(216,182,109,.25) !important;
+}
+
+/* ELEMENTOS GENERALES QUE UTILIZAN VARIABLES DEL TEMA */
+body.dr-christmas-mode a:hover {color: var(--emblema1);}
+body.dr-christmas-mode :is(input, select, textarea) {accent-color: var(--emblema2);}
+body.dr-christmas-mode :is(input[type="submit"], input[type="button"], button, .button1, .button2) {
+    border-color: var(--emblema1);
+}
+body.dr-christmas-mode :is(input[type="submit"], input[type="button"], .button1, .button2):hover {
+    border-color: var(--emblema1) !important;
+    box-shadow: 0 0 .65rem rgba(216,182,109,.18);
+}
+body.dr-christmas-mode :is(.panel, .module, .forumline, .post, .digimon-forum-card, #rift-board) {
+    border-color: var(--theme-border);
+}
+body.dr-christmas-mode .digimon-forum-number {
+    border-color: var(--emblema1);
+    color: var(--emblema1);
+}
+body.dr-christmas-mode .digimon-category-icon,
+body.dr-christmas-mode .digimon-category-line {color: var(--emblema1);}
+body.dr-christmas-mode .digimon-category-line {
+    background: linear-gradient(90deg, transparent, var(--emblema1), var(--linkc1), transparent);
+}
+body.dr-christmas-mode .dr-navbar-counter {border-color: var(--theme-panel-deep);}
+
+/* AJUSTES DE LA SKIN CLARA PARA LOS POSTS */
+body.light-mode.dr-christmas-mode .dr-post-main,
+body.light-mode.dr-christmas-mode .dr-post-main .postbody {
+    background: #E9E8DC !important;
+    color: #34463A !important;
+}
+body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
+    color: #34463A !important;
+}
+
+/* BOTÓN NAVIDEÑO — CENTRADO EN LA SEGUNDA BARRA */
+#dr-christmas-toggle {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    z-index: 8 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 31px !important;
+    height: 29px !important;
+    min-width: 31px !important;
+    min-height: 29px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: translate(-50%, -50%) !important;
+    border: 1px solid #D8B66D !important;
+    border-radius: 50% !important;
+    background: linear-gradient(145deg, #9D303B, #173F30) !important;
+    color: #FFF8E9 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 19px !important;
+    line-height: 1 !important;
+    box-shadow: 0 0 8px rgba(216,182,109,.28), inset 0 0 5px rgba(255,255,255,.08) !important;
+    cursor: pointer !important;
+    transition: background .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
+}
+#dr-christmas-toggle:hover,
+#dr-christmas-toggle:focus-visible {
+    border-color: #F1DDA7 !important;
+    color: #FFFDF5 !important;
+    box-shadow: 0 0 12px rgba(216,182,109,.55) !important;
+}
+#dr-christmas-toggle:focus-visible {outline: 2px solid #F1DDA7 !important; outline-offset: 3px !important;}
+#dr-christmas-toggle.is-active {
+    background: linear-gradient(145deg, #E5C982, #C69B4F) !important;
+    border-color: #FFF1C8 !important;
+    color: #173528 !important;
+    box-shadow: 0 0 12px rgba(229,201,130,.62) !important;
+}
+
+/* NIEVE — DOS CAPAS INDEPENDIENTES, SIN INTERFERIR CON LOS CLICS */
+.dr-christmas-snow {
+    position: fixed !important;
+    top: 0 !important;
+    z-index: 9998 !important;
+    display: block !important;
+    width: min(8vw, 130px) !important;
+    min-width: 34px !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: fill !important;
+    opacity: .82 !important;
+    pointer-events: none !important;
+    user-select: none !important;
+}
+.dr-christmas-snow-left {left: 0 !important;}
+.dr-christmas-snow-right {right: 0 !important; transform: scaleX(-1) !important;}
+
+@media screen and (max-width: 900px), (pointer: coarse) and (hover: none) {
+    #dr-christmas-toggle {
+        width: 39px !important;
+        height: 39px !important;
+        min-width: 39px !important;
+        min-height: 39px !important;
+        font-size: 23px !important;
+    }
+    .dr-christmas-snow {
+        width: max(30px, 8vw) !important;
+        min-width: 0 !important;
+        opacity: .62 !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .dr-christmas-snow {display: none !important;}
+    #dr-christmas-toggle {transition: none !important;}
+}
