@@ -6,7 +6,7 @@
 (function () {
     'use strict';
 
-    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=1.2';
+    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=1.3';
     var SNOW_URL = 'https://diginet26.github.io/mascss/snowfall-sides.svg?v=1.0';
     var STORAGE_KEY = 'digitalRiftChristmasSkin';
     var BODY_CLASS = 'dr-christmas-mode';
@@ -47,21 +47,17 @@
     function addSnow() {
         if (document.getElementById('dr-christmas-snow-left')) return;
 
-        var left = document.createElement('img');
+        var left = document.createElement('div');
         left.id = 'dr-christmas-snow-left';
         left.className = 'dr-christmas-snow dr-christmas-snow-left';
-        left.src = SNOW_URL;
-        left.alt = '';
+        left.style.backgroundImage = 'url("' + SNOW_URL + '")';
         left.setAttribute('aria-hidden', 'true');
-        left.draggable = false;
 
-        var right = document.createElement('img');
+        var right = document.createElement('div');
         right.id = 'dr-christmas-snow-right';
         right.className = 'dr-christmas-snow dr-christmas-snow-right';
-        right.src = SNOW_URL;
-        right.alt = '';
+        right.style.backgroundImage = 'url("' + SNOW_URL + '")';
         right.setAttribute('aria-hidden', 'true');
-        right.draggable = false;
 
         document.body.appendChild(left);
         document.body.appendChild(right);
