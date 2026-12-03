@@ -200,8 +200,9 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
     height: 100vh !important;
     margin: 0 !important;
     padding: 0 !important;
-    object-fit: fill !important;
-    object-position: center center !important;
+    background-repeat: repeat-y !important;
+    background-position: top center !important;
+    background-size: 100% auto !important;
     opacity: .88 !important;
     pointer-events: none !important;
     user-select: none !important;
@@ -218,8 +219,8 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
         font-size: 23px !important;
     }
     .dr-christmas-snow {
-        width: max(30px, 8vw) !important;
-        min-width: 0 !important;
+        width: max(42px, 8vw) !important;
+        min-width: 42px !important;
         opacity: .62 !important;
     }
 }
