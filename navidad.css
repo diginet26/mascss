@@ -215,19 +215,47 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 }
 
 
-/* CABECERA NAVIDEÑA — AJUSTAR IMAGEN AL CONTENEDOR EXISTENTE
-   No modifica la altura del header: escritorio y móvil conservan sus medidas originales.
-   Solo adapta el fondo navideño al área disponible para evitar recortes. */
+/* CABECERA NAVIDEÑA — IMAGEN COMPLETA SIN DEFORMAR
+   La capa nítida usa contain para mostrar todos los personajes.
+   La capa desenfocada rellena los laterales sin cambiar el tamaño del header. */
 body.dr-christmas-mode #rift-header .rift-header-bg,
 body.dr-christmas-mode #rift-header:hover .rift-header-bg {
+    background-image: none !important;
+    background-color: #10251d !important;
+    background-blend-mode: normal !important;
+    filter: none !important;
+    overflow: hidden !important;
+    transition: none !important;
+}
+
+body.dr-christmas-mode #rift-header .rift-header-bg::before,
+body.dr-christmas-mode #rift-header:hover .rift-header-bg::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: -18px !important;
+    display: block !important;
     background-image: url("https://imgur.com/CGuASb4.png") !important;
-    background-size: 100% 100% !important;
+    background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
-    background-blend-mode: normal !important;
-    background-color: transparent !important;
+    filter: blur(14px) brightness(.42) saturate(.85) !important;
+    transform: scale(1.04) !important;
+    opacity: .9 !important;
+    pointer-events: none !important;
+}
+
+body.dr-christmas-mode #rift-header .rift-header-bg::after,
+body.dr-christmas-mode #rift-header:hover .rift-header-bg::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    background-image: url("https://imgur.com/CGuASb4.png") !important;
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
     filter: none !important;
-    transition: none !important;
+    pointer-events: none !important;
 }
 
 body.dr-christmas-mode #rift-header .rift-header-overlay-a1,
