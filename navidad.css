@@ -215,11 +215,19 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 }
 
 
-/* CABECERA NAVIDEÑA — CARNAVAL DIGITAL RIFT */
+/* CABECERA NAVIDEÑA — IMAGEN COMPLETA SIN RECORTES
+   La imagen original mide 1672 × 941 px.
+   Solo la variante navideña adapta la altura del header a esa proporción. */
+body.dr-christmas-mode #rift-header {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 1672 / 941 !important;
+}
+
 body.dr-christmas-mode #rift-header .rift-header-bg,
 body.dr-christmas-mode #rift-header:hover .rift-header-bg {
     background-image: url("https://imgur.com/CGuASb4.png") !important;
-    background-size: cover !important;
+    background-size: 100% 100% !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
     background-blend-mode: normal !important;
@@ -227,6 +235,7 @@ body.dr-christmas-mode #rift-header:hover .rift-header-bg {
     filter: none !important;
     transition: none !important;
 }
+
 body.dr-christmas-mode #rift-header .rift-header-overlay-a1,
 body.dr-christmas-mode #rift-header .rift-header-overlay-a2 {
     opacity: 0 !important;
