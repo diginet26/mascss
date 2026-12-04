@@ -148,47 +148,6 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
     color: #34463A !important;
 }
 
-/* BOTÓN NAVIDEÑO — CENTRADO EN LA SEGUNDA BARRA */
-#dr-christmas-toggle {
-    position: absolute !important;
-    top: 50% !important;
-    left: 50% !important;
-    z-index: 8 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 31px !important;
-    height: 29px !important;
-    min-width: 31px !important;
-    min-height: 29px !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    transform: translate(-50%, -50%) !important;
-    border: 1px solid #D8B66D !important;
-    border-radius: 50% !important;
-    background: linear-gradient(145deg, #9D303B, #173F30) !important;
-    color: #FFF8E9 !important;
-    font-family: Arial, sans-serif !important;
-    font-size: 19px !important;
-    line-height: 1 !important;
-    box-shadow: 0 0 8px rgba(216,182,109,.28), inset 0 0 5px rgba(255,255,255,.08) !important;
-    cursor: pointer !important;
-    transition: background .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
-}
-#dr-christmas-toggle:hover,
-#dr-christmas-toggle:focus-visible {
-    border-color: #F1DDA7 !important;
-    color: #FFFDF5 !important;
-    box-shadow: 0 0 12px rgba(216,182,109,.55) !important;
-}
-#dr-christmas-toggle:focus-visible {outline: 2px solid #F1DDA7 !important; outline-offset: 3px !important;}
-#dr-christmas-toggle.is-active {
-    background: linear-gradient(145deg, #E5C982, #C69B4F) !important;
-    border-color: #FFF1C8 !important;
-    color: #173528 !important;
-    box-shadow: 0 0 12px rgba(229,201,130,.62) !important;
-}
-
 /* NIEVE — DOS CAPAS INDEPENDIENTES, SIN INTERFERIR CON LOS CLICS */
 .dr-christmas-snow {
     position: fixed !important;
@@ -211,13 +170,6 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 .dr-christmas-snow-right {right: 0 !important; transform: scaleX(-1) !important;}
 
 @media screen and (max-width: 900px), (pointer: coarse) and (hover: none) {
-    #dr-christmas-toggle {
-        width: 39px !important;
-        height: 39px !important;
-        min-width: 39px !important;
-        min-height: 39px !important;
-        font-size: 23px !important;
-    }
     .dr-christmas-snow {
         width: max(42px, 8vw) !important;
         min-width: 42px !important;
@@ -226,39 +178,7 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 }
 @media (prefers-reduced-motion: reduce) {
     .dr-christmas-snow {display: none !important;}
-    #dr-christmas-toggle {transition: none !important;}
 }
-
-/* EVITAR QUE LAS MIGAS DE PAN SE CRUCEN CON EL BOTÓN CENTRAL */
-body.dr-christmas-mode .digimon-breadcrumb-slot {
-    max-width: calc(50% - 30px) !important;
-}
-
-/* AJUSTE TÁCTIL: RESERVAR ESPACIO PARA EL BOTÓN EN EL CENTRO */
-@media screen and (max-width: 900px), (pointer: coarse) and (hover: none) {
-    body.dr-christmas-mode .digimon-breadcrumb-slot {
-        margin-left: .5rem !important;
-        max-width: calc(50% - 24px) !important;
-    }
-    body.dr-christmas-mode .digimon-sub-controls {
-        gap: 4px !important;
-    }
-    body.dr-christmas-mode .digimon-sub-button {
-        width: 32px !important;
-        min-width: 32px !important;
-        height: 32px !important;
-        min-height: 32px !important;
-        font-size: 15px !important;
-    }
-    #dr-christmas-toggle {
-        width: 34px !important;
-        min-width: 34px !important;
-        height: 34px !important;
-        min-height: 34px !important;
-        font-size: 20px !important;
-    }
-}
-
 
 /* OPCIÓN NAVIDEÑA EN EL SELECTOR DE VARIANTES */
 .digimon-variant-dropdown button.dr-variant-christmas {
