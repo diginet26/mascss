@@ -213,3 +213,21 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
     text-shadow: none !important;
     box-shadow: 0 0 10px rgba(229,201,130,.58) !important;
 }
+
+
+/* CABECERA NAVIDEÑA — CARNAVAL DIGITAL RIFT */
+body.dr-christmas-mode #rift-header .rift-header-bg,
+body.dr-christmas-mode #rift-header:hover .rift-header-bg {
+    background-image: url("https://imgur.com/CGuASb4.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-blend-mode: normal !important;
+    background-color: transparent !important;
+    filter: none !important;
+    transition: none !important;
+}
+body.dr-christmas-mode #rift-header .rift-header-overlay-a1,
+body.dr-christmas-mode #rift-header .rift-header-overlay-a2 {
+    opacity: 0 !important;
+}
