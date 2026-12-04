@@ -215,49 +215,28 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 }
 
 
-/* CABECERA NAVIDEÑA — IMAGEN COMPLETA SIN DEFORMAR
-   La capa nítida usa contain para mostrar todos los personajes.
-   La capa desenfocada rellena los laterales sin cambiar el tamaño del header. */
+/* CABECERA NAVIDEÑA — IMAGEN A TODO EL CONTENEDOR
+   Mantiene las dimensiones existentes del header y ajusta la imagen a toda el área.
+   La ilustración se estira proporcionalmente al banner, sin capas laterales. */
 body.dr-christmas-mode #rift-header .rift-header-bg,
 body.dr-christmas-mode #rift-header:hover .rift-header-bg {
-    background-image: none !important;
-    background-color: #10251d !important;
+    background-image: url("https://imgur.com/CGuASb4.png") !important;
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
     background-blend-mode: normal !important;
+    background-color: transparent !important;
     filter: none !important;
     overflow: hidden !important;
     transition: none !important;
 }
 
 body.dr-christmas-mode #rift-header .rift-header-bg::before,
-body.dr-christmas-mode #rift-header:hover .rift-header-bg::before {
-    content: "" !important;
-    position: absolute !important;
-    inset: -18px !important;
-    display: block !important;
-    background-image: url("https://imgur.com/CGuASb4.png") !important;
-    background-size: cover !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
-    filter: blur(14px) brightness(.42) saturate(.85) !important;
-    transform: scale(1.04) !important;
-    opacity: .9 !important;
-    pointer-events: none !important;
-}
-
 body.dr-christmas-mode #rift-header .rift-header-bg::after,
+body.dr-christmas-mode #rift-header:hover .rift-header-bg::before,
 body.dr-christmas-mode #rift-header:hover .rift-header-bg::after {
-    content: "" !important;
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    background-image: url("https://imgur.com/CGuASb4.png") !important;
-    background-size: contain !important;
-    background-position: left center !important;
-    background-repeat: no-repeat !important;
-    filter: none !important;
-    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 96%, transparent 100%) !important;
-    mask-image: linear-gradient(to right, #000 0%, #000 96%, transparent 100%) !important;
-    pointer-events: none !important;
+    content: none !important;
+    display: none !important;
 }
 
 body.dr-christmas-mode #rift-header .rift-header-overlay-a1,
