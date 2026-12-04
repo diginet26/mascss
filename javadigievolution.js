@@ -1857,7 +1857,8 @@
                 if (currentStage) {
                     const stageInfo = STAGE_INFO[currentStage];
                     const stageDigimon = getAllDigimon()
-                        .filter(entry => entry.etapa === stageInfo.etapa);
+                        .filter(entry => entry.etapa === stageInfo.etapa)
+                        .sort((a, b) => a.nombre.localeCompare(b.nombre, "es", { sensitivity: "base" }));
                     evolutionTitle.textContent =
                         "CATÁLOGO DE DIGIMON";
                     typeDescription.innerHTML = `
