@@ -215,15 +215,9 @@ body.light-mode.dr-christmas-mode .dr-post-main .postbody .content {
 }
 
 
-/* CABECERA NAVIDEÑA — IMAGEN COMPLETA SIN RECORTES
-   La imagen original mide 1672 × 941 px.
-   Solo la variante navideña adapta la altura del header a esa proporción. */
-body.dr-christmas-mode #rift-header {
-    height: auto !important;
-    min-height: 0 !important;
-    aspect-ratio: 1672 / 941 !important;
-}
-
+/* CABECERA NAVIDEÑA — AJUSTAR IMAGEN AL CONTENEDOR EXISTENTE
+   No modifica la altura del header: escritorio y móvil conservan sus medidas originales.
+   Solo adapta el fondo navideño al área disponible para evitar recortes. */
 body.dr-christmas-mode #rift-header .rift-header-bg,
 body.dr-christmas-mode #rift-header:hover .rift-header-bg {
     background-image: url("https://imgur.com/CGuASb4.png") !important;
