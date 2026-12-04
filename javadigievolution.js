@@ -393,7 +393,7 @@
                     imagen: "https://imgur.com/uAhKb28.png",
                     datos: ["dracomon", "huckmon"],
                     vacuna: ["agumon", "toyagumon", "vmon", "yukiagumon"],
-                    virus: ["betamon", "guilmon"],
+                    virus: ["betamon", "guilmon", "tuymon"],
                     sinatributo: []
                 },
                 nyaromon: {
@@ -493,7 +493,7 @@
                     imagen: "https://imgur.com/TAFCtC7.png",
                     datos: ["gaomon"],
                     vacuna: ["bearmon", "kudamon", "plotmon"],
-                    virus: [],
+                    virus: ["tyumon"],
                     sinatributo: []
                 },
                 pukamon: {
@@ -1516,6 +1516,16 @@
                     virus: [],
                     sinatributo: []
                 },
+                tyumon: {
+                    nombre: "TYUMON",
+                    etapa: "Rookie",
+                    atributo: "Virus",
+                    imagen: "https://imgur.com/viesa2m.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: ["scumon"],
+                    sinatributo: []
+                },
                 monochromon: {
                     nombre: "MONOCHROMON",
                     etapa: "Champion",
@@ -1541,6 +1551,16 @@
                     etapa: "Champion",
                     atributo: "Vacuna",
                     imagen: "https://imgur.com/xg3apXz.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                scumon: {
+                    nombre: "SCUMON",
+                    etapa: "Champion",
+                    atributo: "Vacuna",
+                    imagen: "https://imgur.com/GfRnc4X.png",
                     datos: [],
                     vacuna: [],
                     virus: [],
