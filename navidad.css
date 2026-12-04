@@ -252,9 +252,11 @@ body.dr-christmas-mode #rift-header:hover .rift-header-bg::after {
     display: block !important;
     background-image: url("https://imgur.com/CGuASb4.png") !important;
     background-size: contain !important;
-    background-position: center center !important;
+    background-position: left center !important;
     background-repeat: no-repeat !important;
     filter: none !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 96%, transparent 100%) !important;
+    mask-image: linear-gradient(to right, #000 0%, #000 96%, transparent 100%) !important;
     pointer-events: none !important;
 }
 
