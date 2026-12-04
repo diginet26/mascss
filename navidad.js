@@ -6,11 +6,10 @@
 (function () {
     'use strict';
 
-    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=1.4';
+    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=1.5';
     var SNOW_URL = 'https://diginet26.github.io/mascss/snowfall-sides.svg?v=1.0';
     var STORAGE_KEY = 'digitalRiftChristmasSkin';
     var BODY_CLASS = 'dr-christmas-mode';
-    var BUTTON_ID = 'dr-christmas-toggle';
     var CHRISTMAS_CHARACTER_URL = 'https://imgur.com/stIUuq3.png';
     var CHRISTMAS_RUNNER_URL = 'https://imgur.com/GHV7uoB.png';
     var runnerObserver = null;
@@ -239,15 +238,6 @@
         return true;
     }
 
-    function updateButton(enabled) {
-        var button = document.getElementById(BUTTON_ID);
-        if (!button) return;
-        button.classList.toggle('is-active', enabled);
-        button.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-        button.setAttribute('aria-label', enabled ? 'Desactivar skin navideña' : 'Activar skin navideña');
-        button.title = enabled ? 'Desactivar skin navideña' : 'Activar skin navideña';
-    }
-
     function applySkin(enabled, persist) {
         document.body.classList.toggle(BODY_CLASS, enabled);
         if (enabled) addSnow();
@@ -255,31 +245,7 @@
         syncChristmasCharacter();
         syncChristmasRunner();
         if (persist) savePreference(enabled);
-        updateButton(enabled);
         updateChristmasVariantButton(enabled);
-    }
-
-    function createButton() {
-        var bar = document.querySelector('.digimon-navbar-sub');
-        if (!bar) return false;
-        if (document.getElementById(BUTTON_ID)) return true;
-
-        var button = document.createElement('button');
-        button.id = BUTTON_ID;
-        button.type = 'button';
-        button.textContent = '❄';
-        button.setAttribute('aria-pressed', 'false');
-        button.setAttribute('aria-label', 'Activar skin navideña');
-        button.title = 'Activar skin navideña';
-
-        button.addEventListener('click', function () {
-            var enabled = !document.body.classList.contains(BODY_CLASS);
-            applySkin(enabled, true);
-        });
-
-        bar.appendChild(button);
-        updateButton(document.body.classList.contains(BODY_CLASS));
-        return true;
     }
 
     function start() {
@@ -287,11 +253,13 @@
         applySkin(readPreference(), false);
         watchForCharacterImage();
         watchForRunnerImage();
-        if (createButton() && createChristmasVariantButton()) return;
+        var oldCentralButton = document.getElementById('dr-christmas-toggle');
+        if (oldCentralButton) oldCentralButton.remove();
+        if (createChristmasVariantButton()) return;
 
         // La navbar puede insertarse después de que cargue este script.
         var observer = new MutationObserver(function () {
-            if (createButton() && createChristmasVariantButton()) observer.disconnect();
+            if (createChristmasVariantButton()) observer.disconnect();
         });
         observer.observe(document.documentElement, { childList: true, subtree: true });
     }
