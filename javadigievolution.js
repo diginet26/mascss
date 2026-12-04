@@ -393,7 +393,7 @@
                     imagen: "https://imgur.com/uAhKb28.png",
                     datos: ["dracomon", "huckmon"],
                     vacuna: ["agumon", "toyagumon", "vmon", "yukiagumon"],
-                    virus: ["betamon", "guilmon", "tuymon"],
+                    virus: ["betamon", "guilmon", "tyumon"],
                     sinatributo: []
                 },
                 nyaromon: {
