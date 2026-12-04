@@ -6,7 +6,7 @@
 (function () {
     'use strict';
 
-    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=2.2';
+    var CSS_URL = 'https://diginet26.github.io/mascss/navidad.css?v=2.3';
     var SNOW_URL = 'https://diginet26.github.io/mascss/snowfall-sides.svg?v=1.0';
     var STORAGE_KEY = 'digitalRiftChristmasSkin';
     var BODY_CLASS = 'dr-christmas-mode';
