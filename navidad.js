@@ -12,6 +12,10 @@
     var BODY_CLASS = 'dr-christmas-mode';
     var BUTTON_ID = 'dr-christmas-toggle';
     var CHRISTMAS_CHARACTER_URL = 'https://imgur.com/stIUuq3.png';
+    var CHRISTMAS_RUNNER_URL = 'https://imgur.com/GHV7uoB.png';
+    var runnerObserver = null;
+    var runnerNode = null;
+    var runnerFinder = null;
     var characterObserver = null;
     var characterNode = null;
     var characterFinder = null;
@@ -124,6 +128,63 @@
         });
     }
 
+
+    function syncChristmasRunner() {
+        var image = document.querySelector('#dr-agumon-runner img');
+        if (!image) return;
+
+        if (image !== runnerNode) {
+            if (runnerObserver) runnerObserver.disconnect();
+            runnerNode = image;
+
+            runnerObserver = new MutationObserver(function () {
+                syncChristmasRunner();
+            });
+
+            runnerObserver.observe(image, {
+                attributes: true,
+                attributeFilter: ['src']
+            });
+        }
+
+        var christmasActive = document.body.classList.contains(BODY_CLASS);
+        var currentSrc = image.getAttribute('src') || '';
+
+        if (christmasActive) {
+            if (currentSrc && currentSrc !== CHRISTMAS_RUNNER_URL) {
+                image.dataset.drChristmasOriginalRunnerSrc = currentSrc;
+                image.setAttribute('src', CHRISTMAS_RUNNER_URL);
+            }
+        } else {
+            var originalSrc = image.dataset.drChristmasOriginalRunnerSrc;
+            if (originalSrc && currentSrc === CHRISTMAS_RUNNER_URL) {
+                image.setAttribute('src', originalSrc);
+            }
+            if (originalSrc) {
+                delete image.dataset.drChristmasOriginalRunnerSrc;
+            }
+        }
+    }
+
+    function watchForRunnerImage() {
+        syncChristmasRunner();
+
+        if (document.querySelector('#dr-agumon-runner img') || runnerFinder) return;
+
+        runnerFinder = new MutationObserver(function () {
+            if (document.querySelector('#dr-agumon-runner img')) {
+                syncChristmasRunner();
+                runnerFinder.disconnect();
+                runnerFinder = null;
+            }
+        });
+
+        runnerFinder.observe(document.body, {
+            childList: true,
+            subtree: true
+        });
+    }
+
     function updateButton(enabled) {
         var button = document.getElementById(BUTTON_ID);
         if (!button) return;
@@ -138,6 +199,7 @@
         if (enabled) addSnow();
         else removeSnow();
         syncChristmasCharacter();
+        syncChristmasRunner();
         if (persist) savePreference(enabled);
         updateButton(enabled);
     }
@@ -169,6 +231,7 @@
         loadStylesheet();
         applySkin(readPreference(), false);
         watchForCharacterImage();
+        watchForRunnerImage();
         if (createButton()) return;
 
         // La navbar puede insertarse después de que cargue este script.
