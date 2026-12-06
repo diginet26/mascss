@@ -2720,6 +2720,7 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
 #dr-post .dr-post-body {
     padding: 1.875rem 2.875rem 2.1875rem;
     background: var(--colorfondot);
+    text-align: justify;
 }
 
 /* ==========================================================
@@ -3334,6 +3335,7 @@ body.dark-mode .dr-ficha {--colortextodl: #edf8fb;}
     border-radius: 0.5rem 0.5rem 0 0;
     font-family: "Oxanium";
     font-size: 0.75rem;
+    text-align: justify;
 }
 
 /* ==========================================================
