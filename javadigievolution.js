@@ -793,7 +793,7 @@
                     imagen: "https://imgur.com/ec0mDwU.png",
                     datos: [],
                     vacuna: [],
-                    virus: [],
+                    virus: ["orgemon"],
                     sinatributo: []
                 },
                 blackagumon: {
@@ -843,7 +843,7 @@
                     imagen: "https://imgur.com/CEwOcHU.png",
                     datos: [],
                     vacuna: [],
-                    virus: [],
+                    virus: ["orgemon"],
                     sinatributo: []
                 },
                 bearmon: {
@@ -1013,7 +1013,7 @@
                     imagen: "https://imgur.com/zpJcsiE.png",
                     datos: [],
                     vacuna: [],
-                    virus: [],
+                    virus: ["orgemon"],
                     sinatributo: []
                 },
                 gomamon: {
@@ -1551,6 +1551,16 @@
                     etapa: "Champion",
                     atributo: "Vacuna",
                     imagen: "https://imgur.com/GfRnc4X.png",
+                    datos: [],
+                    vacuna: [],
+                    virus: [],
+                    sinatributo: []
+                },
+                orgemon: {
+                    nombre: "ORGEMON",
+                    etapa: "Champion",
+                    atributo: "Virus",
+                    imagen: "https://imgur.com/VWDAaea.png",
                     datos: [],
                     vacuna: [],
                     virus: [],
