@@ -481,7 +481,7 @@
                     etapa: "Baby",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/l6sYprZ.png",
-                    datos: ["candmon"],
+                    datos: [],
                     vacuna: ["bakumon", "coronamon"],
                     virus: ["picodevimon"],
                     sinatributo: []
@@ -551,7 +551,7 @@
                     etapa: "Baby",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/gK2wira.png",
-                    datos: ["candmon"],
+                    datos: [],
                     vacuna: ["falcomon"],
                     virus: [],
                     sinatributo: []
@@ -881,16 +881,6 @@
                     etapa: "Rookie",
                     atributo: "Sin definir",
                     imagen: "https://imgur.com/RRznHLG.png",
-                    datos: [],
-                    vacuna: [],
-                    virus: [],
-                    sinatributo: []
-                },
-                candmon: {
-                    nombre: "CANDMON",
-                    etapa: "Rookie",
-                    atributo: "Datos",
-                    imagen: "https://imgur.com/nv5F94h.png",
                     datos: [],
                     vacuna: [],
                     virus: [],
